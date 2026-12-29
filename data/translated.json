@@ -1,0 +1,29 @@
+// Translated notes only for validation purposes
+
+[
+    {
+      "id": "note_01",
+      "language": "de",
+      "text": "The patient has been complaining of a dry, dry cough for 3 days; no fever (36.8 C). So far, ibuprofen 400 mg as needed. Auscultation unremarkable. Recommendation: drink plenty of fluids; return if fever > 38.5 C."
+    },
+    {
+        "id": "note_02",
+        "language": "de",
+        "text": "Hypertension follow-up. Blood pressure today: 148/92 mmHg (left). Ramipril 5 mg taken regularly (1-0-0); patient discontinued Amlodipine 5 mg on her own 2 weeks ago due to ankle edema. Switch to Ramipril 5 mg + HCT 12.5 mg discussed."
+    },
+    {
+        "id": "note_03",
+        "language": "de",
+        "text": "Follow-up call with family: The patient was in the hospital last week due to a fall; the letter has not yet been received. No new medications reported. Follow-up appointment scheduled for next Tuesday."
+    },
+    {
+        "id": "note_04",
+        "language": "de",
+        "text": "Primarily penicillin allergy (Exanthem 2018, unconfirmed). Currently uncomplicated cystitis, nitrite positive. Prescription: Fosfomycin 3 g, single dose. Follow-up only if symptoms persist."
+    },
+    {
+        "id": "note_05",
+        "language": "de",
+        "text": "Illegible note / incomplete: ‘Metf... 1000? Break before KM-CT on May 14.’ — Dosage and exact date must be verified with the practice."
+    }
+]
