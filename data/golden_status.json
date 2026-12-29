@@ -1,0 +1,52 @@
+{
+  "required": {
+    "note_01": {
+      "medications": [
+        {
+          "name_contains": "ibuprofen",
+          "status": "active"
+        }
+      ]
+    },
+    "note_02": {
+      "medications": [
+        {
+          "name_contains": "ramipril",
+          "status": "active"
+        },
+        {
+          "name_contains": "amlodipin",
+          "status": "stopped"
+        }
+      ]
+    },
+    "note_03": {
+      "medications_empty": true
+    },
+    "note_04": {
+      "medications": [
+        {
+          "name_contains": "fosfomycin",
+          "status": "prescribed"
+        }
+      ]
+    },
+    "note_05": {
+      "medications": [
+        {
+          "name_contains": "metf",
+          "status": "uncertain",
+          "dose": null
+        }
+      ]
+    }
+  },
+  "optional": {
+    "note_02": [
+      {
+        "name_contains": "hct",
+        "allowed_status": ["uncertain"]
+      }
+    ]
+  }
+}
