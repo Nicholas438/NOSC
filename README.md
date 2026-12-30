@@ -9,8 +9,13 @@ Extracts a strict JSON record from the 5 synthetic German notes in `data/clinica
 
 ```text
 pip install -r requirements.txt
-python -m nosc extract && python -m nosc eval
+python -m nosc extract
 ```
+
+Evaluation suite
+```text
+python -m nosc eval
+```text
 
 Default model: `openai/gpt-oss-120b` (override with `GROQ_MODEL`).
 
@@ -22,8 +27,9 @@ Outputs:
 
 ## Decision Log
 
+Drafted the architecture document and decisions before building to ensure that less corrections are needed.
 Built the schema, grounding, and eval harness first so the model could not invent doses or statuses.
-Biggest tradeoff: Groq `openai/gpt-oss-120b` with strict JSON schema and low reasoning effort, favoring accuracy over the cheaper 20B model.
-AI tools sped up the pipeline and prompt draft; they were weaker on German status nuance such as “besprochen” vs prescribed.
 Kept extracted values in German and grounded every dose/name against the source note.
-With another day: add span offsets, a held-out note set, and a small review UI for uncertainty flags.
+Biggest tradeoff: Groq `openai/gpt-oss-120b` with strict JSON schema and low reasoning effort, favoring accuracy over the cheaper 20B model.
+AI tools sped up the pipeline and prompt draft; however they need to be corrected based on the output/structure when starting a project
+With another day: Create a UI to run these CLI commands and a more comprehensive test suite.
